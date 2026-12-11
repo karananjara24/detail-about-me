@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karan Anjara · TYPO3 &amp; WordPress Developer</title>
+<meta name="claude:search" content="Portfolio website of Karan Anjara, a TYPO3 and WordPress developer from Bhavnagar, Gujarat. Dark hero with a JSON-style intro, then sections for skills, work, about me and a purple contact form. Similar to a modern developer portfolio template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&family=Lora:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff;--alt:#f6f5fa;--card:#fff;--text:#0d0d12;--muted:#55555f;--line:#e4e2ee;--purple:#8309e6;--hero:#252238;--navbg:#fff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121218;--alt:#18181f;--card:#1d1d26;--text:#f2f2f6;--muted:#a3a3b0;--line:#2c2c38;--navbg:#121218;--hero:#1b1930;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121218;--alt:#18181f;--card:#1d1d26;--text:#f2f2f6;--muted:#a3a3b0;--line:#2c2c38;--navbg:#121218;--hero:#1b1930;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navbg);z-index:11}
+.w{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--navbg);z-index:10;border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav b{font-weight:800;font-size:19px}
+nav ul{display:flex;gap:clamp(18px,5vw,56px);list-style:none;margin:0;padding:0}
+nav a{color:var(--text);text-decoration:none;font-weight:500;font-size:16px}
+nav a:hover{color:var(--purple)}
+.hero{background:var(--hero);color:#fff;padding:clamp(48px,9vw,96px) 0}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,6.5vw,68px);line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:-.025em}
+.hero h1 span{color:#b779ff}
+.hero p{color:#c9c7dc;margin:0 0 26px;max-width:42ch}
+.pill{display:inline-flex;gap:6px;background:linear-gradient(90deg,#a56bff,#6a2bf5);border-radius:999px;padding:8px 14px}
+.pill a{color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:8px 14px;border-radius:999px}
+.pill a:hover{background:rgba(255,255,255,.2)}
+pre{margin:0;font:clamp(14px,2.2vw,19px)/1.9 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;white-space:pre}
+pre i{font-style:normal;opacity:0;animation:in .4s forwards}
+.k{color:#4fd6a0}.s{color:#ff9a62}.a{color:#c58bff}.br{color:#ffc933}
+@keyframes in{to{opacity:1}}
+.cur{display:inline-block;width:9px;height:1.1em;background:#fff;vertical-align:-3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+section{padding:clamp(56px,9vw,96px) 0}
+.alt{background:var(--alt)}
+.lbl{font:500 22px Lora,Georgia,serif;margin:0}
+.hd{display:flex;align-items:center;gap:28px;margin:0 0 44px}
+.hd h2{font-size:clamp(34px,6vw,54px);line-height:1.1;margin:0;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.hd .ln{flex:1;height:4px;background:var(--purple);border-radius:2px;margin-top:22px}
+h2.big{font-size:clamp(32px,6vw,52px);font-weight:800;letter-spacing:-.02em;margin:0 0 36px;line-height:1.1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 14px 20px;text-align:center;font-weight:800;transition:.2s}
+.sk:hover{transform:translateY(-4px);border-color:var(--purple)}
+.sk .ic{width:62px;height:62px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
+.job{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-bottom:56px;align-items:start}
+.job h3{font-size:clamp(24px,4vw,34px);margin:0 0 14px;font-weight:800;line-height:1.2;grid-column:1/-1}
+.vis{background:var(--hero);border-radius:14px;min-height:240px;display:flex;flex-direction:column;justify-content:center;padding:26px;color:#fff;font:15px/1.8 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
+.job ul{margin:0;padding-left:22px}.job li{margin-bottom:10px}
+.job .m{color:var(--muted);margin:0 0 10px;grid-column:1/-1}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.cols p{margin:0}.cols strong{font-weight:800}
+.contact{background:var(--purple);color:#fff}
+.contact .w{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact h2{font-size:clamp(38px,7vw,62px);font-weight:800;margin:0 0 24px}
+.contact p{font-size:20px;font-weight:500;line-height:1.5;max-width:30ch}
+label{display:block;font-weight:500;margin:0 0 6px}
+input,textarea{width:100%;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px 16px;color:#fff;font:inherit;margin-bottom:18px}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.6)}
+textarea{min-height:130px;resize:vertical}
+.sub{background:#fff;color:var(--purple);border:0;border-radius:999px;padding:14px 38px;font:800 17px Inter,sans-serif;cursor:pointer}
+.sub:hover{transform:scale(1.04)}
+.cb{display:flex;flex-direction:column;gap:14px;align-items:flex-start;justify-content:center}
+.cbtn{background:#fff;color:var(--purple);text-decoration:none;font-weight:800;font-size:18px;padding:14px 34px;border-radius:999px;transition:.2s}
+.cbtn:hover{transform:scale(1.05)}
+.sk .ic svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+footer{background:var(--purple);color:rgba(255,255,255,.8);padding:0 0 32px;font-size:14px}
+.rv{opacity:0;transform:translateY(22px);transition:.7s}.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}pre i{animation:none;opacity:1}.cur{animation:none}}
+@media (max-width:760px){
+  .hero .w,.job,.contact .w{grid-template-columns:1fr}.cols{grid-template-columns:1fr;gap:22px}
+  .hd{gap:14px}.hd h2{white-space:normal}.contact p{max-width:none}
+  nav ul{gap:16px}
+}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Karan</b>
+<ul><li><a href="#skills">Skills</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="w">
+<div>
+<h1>Hi, I’m <span>Karan.</span><br>I build CMS websites.</h1>
+<p>TYPO3 and WordPress developer from Bhavnagar, Gujarat. About 1.6 years of professional experience.</p>
+<div class="pill"><a href="https://linkedin.com/in/your-profile">in</a><a href="https://github.com/your-username">GitHub</a><a href="mailto:your-email@example.com">Mail</a></div>
+</div>
+<pre><i style="animation-delay:.2s"><span class="br">{</span></i>
+<i style="animation-delay:.7s">  <span class="k">"name"</span>: <span class="s">"karan"</span>,</i>
+<i style="animation-delay:1.2s">  <span class="k">"occupation"</span>: <span class="s">"typo3 &amp; wordpress developer"</span>,</i>
+<i style="animation-delay:1.7s">  <span class="k">"stack"</span>: <span class="a">[</span><span class="s">"php"</span>, <span class="s">"typo3"</span>, <span class="s">"wordpress"</span><span class="a">]</span>,</i>
+<i style="animation-delay:2.2s">  <span class="k">"open_to"</span>: <span class="s">"ahmedabad"</span></i>
+<i style="animation-delay:2.7s"><span class="br">}</span><span class="cur"></span></i></pre>
+</div></header>
+
+<section id="skills"><div class="w rv">
+<h2 class="big">Skills, zero issues</h2>
+<div class="grid" id="sg"></div>
+</div></section>
+
+<section id="work" class="alt"><div class="w rv">
+<div class="hd"><div><p class="lbl">Portfolio</p><h2>My Work</h2></div><div class="ln"></div></div>
+<div class="job">
+<h3>TYPO3 &amp; WordPress Developer, Remotedevs Infotech</h3>
+<div class="vis"><span class="k">role</span>: typo3_wordpress_dev<br><span class="k">where</span>: Bhavnagar, Gujarat<br><span class="k">experience</span>: ~1.6 years<br><span class="k">works_with</span>: PHP, MySQL, REST APIs</div>
+<ul><li>Building and maintaining websites on TYPO3 and WordPress</li><li>Day-to-day work with PHP, MySQL and REST APIs</li><li>Version control with Git, debugging with Chrome DevTools</li></ul>
+</div>
+<div class="job">
+<h3>Published TYPO3 extension: rd_comments</h3>
+<div class="vis"><span class="k">ext_key</span>: rd_comments<br><span class="k">type</span>: TYPO3 extension<br><span class="k">status</span>: <span class="s">published</span><br><span class="k">where</span>: TYPO3 Extension Repository</div>
+<ul><li>Built a comments extension for TYPO3</li><li>Published it on the official TYPO3 Extension Repository</li></ul>
+</div>
+</div></section>
+
+<section id="about"><div class="w rv">
+<div class="hd"><div><p class="lbl">Portfolio</p><h2>About Me</h2></div><div class="ln"></div></div>
+<div class="cols">
+<p>I’m a web developer who works mostly with <strong>TYPO3</strong>, and I’m growing my WordPress skills alongside it. My daily stack is PHP, MySQL, JavaScript and jQuery.</p>
+<p>I graduated with a <strong>BCA in 2024</strong> from Swami Sahajanand College of Computer Science, Bhavnagar, and started working as a developer right after.</p>
+<p>I like contributing back to the community, which is why I published my TYPO3 extension. <strong>I’m open to relocating to Ahmedabad.</strong></p>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="w rv">
+<div><h2>Wanna talk?</h2><p>Hiring, or have a TYPO3 or WordPress project? Reach out anywhere below.</p></div>
+<div class="cb">
+<a class="cbtn" href="mailto:your-email@example.com">✉ Email me</a>
+<a class="cbtn" href="https://linkedin.com/in/your-profile">in LinkedIn</a>
+<a class="cbtn" href="https://github.com/your-username">⌥ GitHub</a>
+</div>
+</div></section>
+<footer><div class="w">© 2026 Karan Anjara · Bhavnagar, Gujarat</div></footer>
+
+<script>
+var EMAIL='your-email@example.com';
+var T='fill="#fff" stroke="none" text-anchor="middle" font-weight="800" font-family="Inter,sans-serif"';
+var SK=[
+['PHP','#7a86b8','<ellipse cx="12" cy="12" rx="10" ry="6.2"/><text x="12" y="14.6" font-size="7.5" '+T+'>php</text>'],
+['TYPO3','#ff8700','<path d="M5 6h14v3h-5.5v10h-3V9H5z" fill="#fff" stroke="none"/>'],
+['WordPress','#21759b','<circle cx="12" cy="12" r="9.5"/><text x="12" y="15.6" font-size="10" '+T+'>W</text>'],
+['JavaScript','#d4b106','<rect x="3.5" y="3.5" width="17" height="17" rx="2.5" fill="#fff" stroke="none"/><text x="12" y="16.8" font-size="9.5" font-weight="800" text-anchor="middle" fill="#d4b106" stroke="none" font-family="Inter,sans-serif">JS</text>'],
+['HTML / CSS','#e44d26','<path d="M5 4h14l-1.3 14L12 20l-5.7-2z"/><path d="M8.5 8h7M9 11.5h6l-.4 4L12 16.5l-2.6-1" stroke-width="1.5"/>'],
+['jQuery','#0868ac','<text x="12" y="16" font-size="11" '+T+'>jQ</text>'],
+['MySQL','#00758f','<ellipse cx="12" cy="6.5" rx="7" ry="2.8"/><path d="M5 6.5v11c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-11M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8"/>'],
+['REST APIs','#2e9e5b','<path d="M4 8h14m-3-3l3 3-3 3M20 16H6m3-3l-3 3 3 3"/>'],
+['Git','#f05033','<circle cx="7" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="9" r="2"/><path d="M7 7v10M17 11c0 4-10 2.5-10 6"/>'],
+['Chrome DevTools','#4285f4','<path d="M9 8l-4 4 4 4M15 8l4 4-4 4M13 6l-2 12"/>'],
+['Claude Code','#cc785c','<path d="M4 7l5 5-5 5M12 18h8"/>']
+];
+document.getElementById('sg').innerHTML=SK.map(function(s){
+  return '<div class="sk"><div class="ic" style="background:'+s[1]+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+s[2]+'</svg></div>'+s[0]+'</div>'}).join('');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(x){io.observe(x)});
+</script>
+</body>
+</html>
