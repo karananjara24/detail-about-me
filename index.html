@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Karan Anjara · TYPO3 &amp; WordPress Developer</title>
-<meta name="claude:search" content="Portfolio website of Karan Anjara, a TYPO3 and WordPress developer from Bhavnagar, Gujarat. Dark hero with a JSON-style intro, then sections for skills, work, about me and a purple contact form. Similar to a modern developer portfolio template.">
+<meta name="claude:search" content="Portfolio website of Karan Anjara, a TYPO3 and WordPress developer from Bhavnagar, Gujarat. Dark hero with a JSON-style intro, then sections for skills, work, about me and a purple contact section. Similar to a modern developer portfolio template.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&family=Lora:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -50,27 +50,20 @@ h2.big{font-size:clamp(32px,6vw,52px);font-weight:800;letter-spacing:-.02em;marg
 .sk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 14px 20px;text-align:center;font-weight:800;transition:.2s}
 .sk:hover{transform:translateY(-4px);border-color:var(--purple)}
 .sk .ic{width:62px;height:62px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
+.sk .ic svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .job{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-bottom:56px;align-items:start}
 .job h3{font-size:clamp(24px,4vw,34px);margin:0 0 14px;font-weight:800;line-height:1.2;grid-column:1/-1}
 .vis{background:var(--hero);border-radius:14px;min-height:240px;display:flex;flex-direction:column;justify-content:center;padding:26px;color:#fff;font:15px/1.8 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
 .job ul{margin:0;padding-left:22px}.job li{margin-bottom:10px}
-.job .m{color:var(--muted);margin:0 0 10px;grid-column:1/-1}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
 .cols p{margin:0}.cols strong{font-weight:800}
 .contact{background:var(--purple);color:#fff}
 .contact .w{display:grid;grid-template-columns:1fr 1fr;gap:48px}
 .contact h2{font-size:clamp(38px,7vw,62px);font-weight:800;margin:0 0 24px}
 .contact p{font-size:20px;font-weight:500;line-height:1.5;max-width:30ch}
-label{display:block;font-weight:500;margin:0 0 6px}
-input,textarea{width:100%;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px 16px;color:#fff;font:inherit;margin-bottom:18px}
-input::placeholder,textarea::placeholder{color:rgba(255,255,255,.6)}
-textarea{min-height:130px;resize:vertical}
-.sub{background:#fff;color:var(--purple);border:0;border-radius:999px;padding:14px 38px;font:800 17px Inter,sans-serif;cursor:pointer}
-.sub:hover{transform:scale(1.04)}
 .cb{display:flex;flex-direction:column;gap:14px;align-items:flex-start;justify-content:center}
 .cbtn{background:#fff;color:var(--purple);text-decoration:none;font-weight:800;font-size:18px;padding:14px 34px;border-radius:999px;transition:.2s}
 .cbtn:hover{transform:scale(1.05)}
-.sk .ic svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 footer{background:var(--purple);color:rgba(255,255,255,.8);padding:0 0 32px;font-size:14px}
 .rv{opacity:0;transform:translateY(22px);transition:.7s}.rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}pre i{animation:none;opacity:1}.cur{animation:none}}
@@ -89,10 +82,10 @@ footer{background:var(--purple);color:rgba(255,255,255,.8);padding:0 0 32px;font
 <div>
 <h1>Hi, I’m <span>Karan.</span><br>I build CMS websites.</h1>
 <p>TYPO3 and WordPress developer from Bhavnagar, Gujarat. About 1.6 years of professional experience.</p>
-<div class="pill"><a href="https://linkedin.com/in/your-profile">in</a><a href="https://github.com/your-username">GitHub</a><a href="mailto:your-email@example.com">Mail</a></div>
+<div class="pill"><a href="https://www.linkedin.com/in/karan-anjara-1892b0342/" target="_blank" rel="noopener">in</a><a href="https://github.com/karananjara24" target="_blank" rel="noopener">GitHub</a><a href="mailto:kjanjara123@gmail.com">Mail</a></div>
 </div>
 <pre><i style="animation-delay:.2s"><span class="br">{</span></i>
-<i style="animation-delay:.7s">  <span class="k">"name"</span>: <span class="s">"karan"</span>,</i>
+<i style="animation-delay:.7s">  <span class="k">"name"</span>: <span class="s">"Karan Anjara"</span>,</i>
 <i style="animation-delay:1.2s">  <span class="k">"occupation"</span>: <span class="s">"typo3 &amp; wordpress developer"</span>,</i>
 <i style="animation-delay:1.7s">  <span class="k">"stack"</span>: <span class="a">[</span><span class="s">"php"</span>, <span class="s">"typo3"</span>, <span class="s">"wordpress"</span><span class="a">]</span>,</i>
 <i style="animation-delay:2.2s">  <span class="k">"open_to"</span>: <span class="s">"ahmedabad"</span></i>
@@ -129,15 +122,14 @@ footer{background:var(--purple);color:rgba(255,255,255,.8);padding:0 0 32px;font
 <section id="contact" class="contact"><div class="w rv">
 <div><h2>Wanna talk?</h2><p>Hiring, or have a TYPO3 or WordPress project? Reach out anywhere below.</p></div>
 <div class="cb">
-<a class="cbtn" href="mailto:your-email@example.com">✉ Email me</a>
-<a class="cbtn" href="https://linkedin.com/in/your-profile">in LinkedIn</a>
-<a class="cbtn" href="https://github.com/your-username">⌥ GitHub</a>
+<a class="cbtn" href="mailto:kjanjara123@gmail.com">✉ Email me</a>
+<a class="cbtn" href="https://www.linkedin.com/in/karan-anjara-1892b0342/" target="_blank" rel="noopener">in LinkedIn</a>
+<a class="cbtn" href="https://github.com/karananjara24" target="_blank" rel="noopener">⌥ GitHub</a>
 </div>
 </div></section>
 <footer><div class="w">© 2026 Karan Anjara · Bhavnagar, Gujarat</div></footer>
 
 <script>
-var EMAIL='your-email@example.com';
 var T='fill="#fff" stroke="none" text-anchor="middle" font-weight="800" font-family="Inter,sans-serif"';
 var SK=[
 ['PHP','#7a86b8','<ellipse cx="12" cy="12" rx="10" ry="6.2"/><text x="12" y="14.6" font-size="7.5" '+T+'>php</text>'],
